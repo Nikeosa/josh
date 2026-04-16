@@ -1,7 +1,6 @@
 * {
     padding: 14px 18px;
     margin-bottom: 12px;
-    border-radius: 12px;
     width: 200px;
     padding-right: 20px;
 }
@@ -12,7 +11,29 @@ body {
     font-family: Arial, sans-serif;
 }
 
-.button {
-    border-radius: 19px;
-    color: yellow;
+div {
+    border: 1px solid black;
+    padding: 100px;
+    margin: 20px;
+    
+}
+
+button {
+    background-color: yellow;
+    font-family: Arial, sans-serif;
+    border-radius: 200px;
+}
+
+input {
+    border-radius: 25px;
+}
+
+header {
+    padding: 100px;
+    padding-bottom: 70px;
+    width: 20px;
+}
+
+footer {
+    border: 1px solid black;
 }
